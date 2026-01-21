@@ -1,0 +1,88 @@
+#main 
+{
+    height: auto;
+    width: 250px;
+    background-color: rgba(0, 0, 0, 0.87);
+    border-radius: 20px;
+}
+html, body
+{
+    margin:0;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+#main #upper
+{
+    height: 75px;
+    margin-top: 15px;
+    background-color: black;
+     border-radius: 7px;
+}
+#main #lower
+{
+    background-color: rgb(89, 87, 87);
+    height:390px;
+    border-bottom-right-radius:20px;
+    border-bottom-left-radius:20px;
+    border-top-right-radius:7px;
+    border-top-left-radius:7px;
+    display: flex;     
+    gap: 10px;           
+    flex-wrap: wrap;      
+    margin-top: 10px;
+
+}
+
+#main #lower .button
+{
+    width: 50px;
+    height: 50px;
+    left: 11px;
+    top: 10px;
+    position: relative;
+    border-radius: 30px;
+    background-color:  rgb(89, 87, 87);
+    border: 0.2px solid;
+}
+#main #lower .button p
+{
+    text-align: center;
+    font-size: medium;
+    color: white;
+    font-weight: bold;
+}
+#main #lower .button:hover
+{
+    transform: scale(1.03);
+    transition: ease 0.2s;
+}
+#main #lower #ac
+{
+    color: rgb(6, 173, 6);
+
+}
+#main #lower #del
+{
+    color: rgb(6, 173, 6);
+}
+#main #lower #eq
+{
+    color: white;
+    background-color:rgb(189, 131, 22);
+}
+#main #upper #kaam 
+{
+    color: whitesmoke;
+    height:60px ;
+    background-color:rgb(89, 87, 87) ;
+     display: flex;
+    justify-content: flex-end;   
+    align-items: center;
+    padding-right: 10px;  
+}
+#main #upper #kaam p
+{
+    font-size: x-large;
+}
